@@ -1,0 +1,35 @@
+
+# Node.js
+node_modules/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak

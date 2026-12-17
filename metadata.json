@@ -1,0 +1,5 @@
+{
+  "name": "AsiaQuant Sentiment",
+  "version": "1.0.0",
+  "description": "Quantitative multi-source social sentiment and Exa news pipeline forecasting n+1 equity prices across HKEX and KRX with walk-forward out-of-sample validation."
+}

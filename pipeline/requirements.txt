@@ -1,0 +1,10 @@
+# Python 3.11+ Pipeline Dependencies
+# Note: All modules also run natively with zero external packages using Python 3.11 stdlib.
+apify-client>=1.7.0
+exa-py>=1.0.15
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+yfinance>=0.2.38
+beautifulsoup4>=4.12.3
+requests>=2.31.0
